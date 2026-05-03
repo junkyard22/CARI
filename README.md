@@ -104,8 +104,8 @@ This repository serves as a **defensive publication** establishing prior art for
 
 See [`PRIOR_ART.md`](./PRIOR_ART.md) for the full disclosure document.
 
-**Original concept date:** February 2025  
-**Formal disclosure date:** April 14, 2025
+**Original concept date:** February 2026  
+**Formal disclosure date:** April 14, 2026
 
 ---
 
@@ -134,4 +134,4 @@ The author retains all rights to build, commercialize, and further develop the d
 
 ---
 
-*Yak Stacks | junkyard22 | 2025*
+*Yak Stacks | junkyard22 | 2026*
