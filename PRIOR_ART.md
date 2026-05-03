@@ -23,8 +23,8 @@ This disclosure is intended to:
 | Field | Value |
 |---|---|
 | **Author** | James (GitHub: junkyard22) — Yak Stacks |
-| **Original Concept Date** | February 2025 |
-| **Formal Disclosure Date** | April 14, 2025 |
+| **Original Concept Date** | February 2026 |
+| **Formal Disclosure Date** | April 14, 2026 |
 | **Platform** | Orca Enterprise / Yak Stacks |
 | **Repository** | github.com/junkyard22/CARI |
 | **License** | CC0 1.0 Universal |
@@ -33,7 +33,7 @@ This disclosure is intended to:
 
 ## Origin & Conception
 
-CARI was conceived in February 2025 by a practicing SUD (Substance Use Disorder) treatment professional with nearly 25 years of experience inside a CARF-accredited treatment facility. The concept originated from direct daily exposure to two parallel pain points:
+CARI was conceived in February 2026 by a practicing SUD (Substance Use Disorder) treatment professional with nearly 25 years of experience inside a CARF-accredited treatment facility. The concept originated from direct daily exposure to two parallel pain points:
 
 1. **Clinical documentation burden** — ASAM weekly updates, intake notes, progress documentation, and treatment plan maintenance consuming significant staff time on a recurring weekly basis across all active clients
 
@@ -41,7 +41,7 @@ CARI was conceived in February 2025 by a practicing SUD (Substance Use Disorder)
 
 **Key insight:** CARF accreditation preparation is not a periodic event — it is a continuous operational state. CARI was conceived as the system that makes survey readiness a default condition rather than an emergency response.
 
-The concept was expanded in April 2025 to cover the full spectrum of healthcare accreditation bodies — Joint Commission, CAP, CHAP, ACHC, AAAHC, CMS CoPs — recognizing that the core platform architecture serves any survey-accredited organization with only a standards library swap.
+The concept was expanded in April 2026 to cover the full spectrum of healthcare accreditation bodies — Joint Commission, CAP, CHAP, ACHC, AAAHC, CMS CoPs — recognizing that the core platform architecture serves any survey-accredited organization with only a standards library swap.
 
 ---
 
@@ -143,8 +143,8 @@ CARI Platform
 
 | Date | Entry |
 |---|---|
-| February 2025 | Original concept conceived — SUD facility compliance and documentation AI |
-| April 14, 2025 | Formal prior art disclosure — expanded to full healthcare compliance platform covering CARF, Joint Commission, CAP, CHAP, ACHC, AAAHC, CMS CoPs |
+| February 2026 | Original concept conceived — SUD facility compliance and documentation AI |
+| April 14, 2026 | Formal prior art disclosure — expanded to full healthcare compliance platform covering CARF, Joint Commission, CAP, CHAP, ACHC, AAAHC, CMS CoPs |
 
 ---
 
@@ -156,4 +156,4 @@ See [LICENSE](./LICENSE) for full terms.
 
 ---
 
-*Yak Stacks | junkyard22 | April 2025*
+*Yak Stacks | junkyard22 | April 2026*
